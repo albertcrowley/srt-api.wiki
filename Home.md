@@ -1,1 +1,2 @@
-Welcome to the srt-api wiki!
+# Application Documentation
+* [User Accounts](User Accounts)
